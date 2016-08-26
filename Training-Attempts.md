@@ -9,4 +9,4 @@ Allowing mirroring.  Embedding 495x495 images into 512x512 image.
 |---------|-----------|-------|---------|---------------|------------------|---------------------------|
 |   1     |  1.0e-5   | 0.0   |   Y     |  100          | acc=95,loss=0.5  | class weights too low (100)|
 |   2     |  1.0e-4   | 0.0   |   Y     |  10000        | acc=80,loss=50-100 | after 8 epochs, was giving scores of 0 to all pixels.   |
-|   3     |  1.0e-5   | 0.0   |   Y     |  10000        | (in progress) | setup deconv layers to do start as bilinear upsampling.   |
+|   3     |  1.0e-5   | 0.0   |   Y     |  10000        | (in progress) | init deconv layers to bilinear upsampling.(kernel=4,sride=2,pad=1)   |

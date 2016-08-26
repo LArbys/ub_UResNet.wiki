@@ -5,6 +5,7 @@
 
 Allowing mirroring.  Embedding 495x495 images into 512x512 image.
 
-| Attempt | learning rate | weight decay |  mirror |  result after 20 epochs  |
-|---------|---------------|--------------|---------|--------------------------|
-|   1     |  1.0e-5       | 0.0          |   Y     |
+| Attempt | learning rate | weight decay |  mirror |  after 10 epochs  |            notes          |
+|---------|---------------|--------------|---------|-------------------|---------------------------|
+|   1     |  1.0e-5       | 0.0          |   Y     |  acc=95,loss=0.5  | class weights too low (100) I think |
+|   2     |  1.0e-4       | 0.0          |   Y     |                   | (in progress)              |
